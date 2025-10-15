@@ -1,0 +1,40 @@
+.jumbotron {
+    padding-top: 6rem;
+    background-color: #eed1ec;
+}
+
+.card-img-top {
+    width: 100%; /* Lebar gambar mengikuti lebar card */
+    height: 200px; /* Tinggi gambar tetap */
+    object-fit: cover; /* Memastikan gambar tetap proporsional dan tidak terdistorsi */
+}
+
+.card-body {
+    text-align: center; /* Center align text inside card-body */
+}
+.btn {
+    margin: auto; /* Center button horizontally */
+    display: block; /* Ensure button is treated as a block-level element */
+}
+
+section {
+    padding-top: 6rem; /* Offset padding untuk menghindari overlap dengan navbar */
+}
+
+.galery-img {
+    width: 100%;
+    height: auto; /* untuk memastikan gambar tetap proporsional */
+    object-fit: cover; /* agar gambar memenuhi kolom */
+}
+
+#galery .row> *{
+    padding: 0%;
+}
+body {
+    background-image: url('img/coguette.jpeg'); /* Ganti dengan path gambar yang diinginkan */
+    background-size: cover; /* Agar gambar menutupi seluruh area */
+    background-position: center; /* Agar gambar berada di tengah */
+}
+
+
+
